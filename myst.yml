@@ -1,0 +1,15 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: b6d7c9ce-376b-4f9d-bd55-88da7fb16c33
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  github: https://github.com/Stein-NKND/blueboat-field-scripts
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
