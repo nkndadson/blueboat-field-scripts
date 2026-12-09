@@ -2,7 +2,7 @@ version: 1
 
 project:
   id: b6d7c9ce-376b-4f9d-bd55-88da7fb16c33
-  title: Something something something
+  title: Environment Data Collection With BlueRobotics BlueBloat
   github: https://github.com/Stein-NKND/blueboat-field-scripts
 
   toc:
@@ -12,21 +12,28 @@ project:
 
     - file: getting_started.md
 
-    - title: Hardware
+    - title: Integrations
       children:
-        - file: hardware/winch_system.md
-        - file: hardware/event_camera_system.md
+        - file: integrations/system_overview.md
+        - file: integrations/winch.md
+        - file: integrations/sonde.md
+        - file: integrations/event_camera.md
+        - file: integrations/acoustics.md
 
     - title: Mission Scripts
       children:
         - file: mission_scripts/mission_controller.md
         - file: mission_scripts/winch_controller.md
+        - file: mission_scripts/camera_scripts.md
 
     - title: Operation
       children:
         - file: operation/mission_planning.md
+        - file: operation/deployment.md
     
     - file: troubleshooting.md
+
+    - file: useful_links.md
 
   exclude:
     - _build/**
